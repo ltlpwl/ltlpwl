@@ -1,1 +1,1 @@
-🌐 [Ltaku news network](//ltlpwl.com)
+🌐 [LTAKU News Network](//ltlpwl.com)
